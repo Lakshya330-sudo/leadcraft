@@ -1,0 +1,65 @@
+{
+  "name": "leadcraft",
+  "version": "0.1.0",
+  "description": "Lead generator plugin for AI coding agents (Claude Code, OpenCode, any MCP harness). Discover prospects from the open web, store them in a spreadsheet, and draft personalized cold outreach — no paid APIs, no SMTP, no LinkedIn scraping.",
+  "keywords": [
+    "claude-code",
+    "claude-plugin",
+    "mcp",
+    "mcp-server",
+    "opencode",
+    "leads",
+    "lead-generation",
+    "prospecting",
+    "cold-email",
+    "outreach",
+    "freelance",
+    "agency",
+    "sales",
+    "ai-agent"
+  ],
+  "homepage": "https://github.com/Lakshya330-sudo/leadcraft#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Lakshya330-sudo/leadcraft.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Lakshya330-sudo/leadcraft/issues"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "Lakshya Rawat",
+    "email": "rawatlakshya022@gmail.com"
+  },
+  "bin": {
+    "leads": "./bin/leads.js"
+  },
+  "workspaces": [
+    "mcp-server"
+  ],
+  "scripts": {
+    "build": "npm run build -w leads-mcp-server",
+    "prepare": "npm run build --if-present",
+    "start": "node bin/leads.js",
+    "mcp": "node bin/leads.js mcp",
+    "test": "node bin/leads.js version"
+  },
+  "files": [
+    "bin/",
+    ".claude-plugin/",
+    "commands/",
+    "skills/",
+    "templates/",
+    "mcp-server/src/",
+    "mcp-server/dist/",
+    "mcp-server/package.json",
+    "mcp-server/tsconfig.json",
+    "mcp-server/README.md",
+    "CLAUDE.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

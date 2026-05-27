@@ -1,0 +1,20 @@
+{
+  "name": "leads",
+  "version": "0.1.0",
+  "description": "Lead generator for freelancers and agencies. Discovers prospective clients on the open web, stores them in a spreadsheet, and drafts personalized cold outreach. Pure-markdown plugin — no runtime required.",
+  "author": {
+    "name": "Lakshya Rawat",
+    "email": "rawatlakshya022@gmail.com"
+  },
+  "homepage": "",
+  "license": "MIT",
+  "keywords": [
+    "leads",
+    "prospecting",
+    "cold-email",
+    "freelance",
+    "agency",
+    "sales",
+    "outreach"
+  ]
+}

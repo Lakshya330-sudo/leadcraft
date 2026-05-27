@@ -1,0 +1,75 @@
+# =============================================================================
+# leadcraft .gitignore
+# =============================================================================
+
+# --- Dependencies & build output ---------------------------------------------
+node_modules/
+*/node_modules/
+dist/
+*/dist/
+*.tsbuildinfo
+
+# --- User data (NEVER commit — contains real leads, emails, contacts) --------
+# Anchored to repo root so it does NOT match mcp-server/src/data/ (which is source code).
+/data/
+!/data/.gitkeep
+/mcp-server/data/
+
+# --- Foreign Claude Code / agent plugin state --------------------------------
+# These files are written by other plugins (ruvector, ruflo-*, intelligence, etc.)
+# leaking into the working directory. They are NOT part of this project.
+*.db
+*.sqlite
+*.sqlite3
+ruvector.db
+.ruvector/
+.ruflo/
+.agentdb/
+.intelligence/
+.claude-state/
+
+# --- Secrets -----------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+.npmrc
+.credentials
+
+# --- Editor / IDE ------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# --- OS junk -----------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# --- Logs / debug ------------------------------------------------------------
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# --- npm pack output ---------------------------------------------------------
+*.tgz
+leadcraft-*.tgz
+leads-plugin-*.tgz
+
+# --- Local overrides / scratch -----------------------------------------------
+.cache/
+tmp/
+scratch/
+TODO.local.md
